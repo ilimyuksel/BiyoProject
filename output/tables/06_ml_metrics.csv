@@ -1,0 +1,10 @@
+Model,Setup,Accuracy,Precision,Recall,F1
+Random Forest,Setup-1 (Biyolojik),0.9932,0.9982,0.9947,0.9965
+Random Forest,Setup-2a (SelectKBest),0.9932,0.9982,0.9947,0.9965
+Random Forest,Setup-2b (PCA-50),0.988,0.9895,0.9982,0.9938
+SVM,Setup-1 (Biyolojik),0.9966,1.0,0.9965,0.9982
+SVM,Setup-2a (SelectKBest),0.9949,0.9982,0.9965,0.9973
+SVM,Setup-2b (PCA-50),0.9949,0.9982,0.9965,0.9973
+Logistic Regression,Setup-1 (Biyolojik),0.9949,0.9982,0.9965,0.9973
+Logistic Regression,Setup-2a (SelectKBest),0.9966,0.9982,0.9982,0.9982
+Logistic Regression,Setup-2b (PCA-50),0.9966,0.9982,0.9982,0.9982

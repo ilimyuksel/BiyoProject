@@ -1,0 +1,21 @@
+# Ham veri — 4.4GB, GitHub'a yüklenmiyor
+GSE39582_RAW/
+
+# Büyük ML matrisi — 28MB
+output/tables/ml_expression_matrix.csv
+
+# Ara dosyalar
+RAPOR.html
+rapor_style.css
+Rplots.pdf
+RAPOR_YAPILACAKLAR.md
+
+# R binary çıktıları
+output/rdata/
+
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
